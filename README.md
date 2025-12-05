@@ -48,5 +48,5 @@ A demonstration of the app's flow, including the custom calendar, drag-and-drop 
 Download the latest APK to test the application on an Android device.
 
 [Download APK](https://drive.google.com/file/d/1tzC2-tiBaUeUOKkCBaZd6kH75yXb9YGR/view?usp=sharing)
-[Download APK](https://drive.google.com/file/d/1tzC2-tiBaUeUOKkCBaZd6kH75yXb9YGR/view?usp=sharing)
+
 
