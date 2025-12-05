@@ -10,7 +10,7 @@ A Flutter application demonstrating advanced UI implementation, state management
 
 ## 2. Project Structure
 
-The project follows a Clean Architecture approach separating concerns into (MVC) Models, Views, Controllers and Utilities.
+The project follows a Clean Architecture approach separating concerns into Views, Controllers, Models, and Utilities.
 
 ```
 lib/
@@ -34,18 +34,19 @@ lib/
 
 | Nutrition Screen | Training Calendar | Mood Tracker |
 |:---:|:---:|:---:|
-| ![Nutrition](https://github.com/username/project-name/tree/main/screenshots/nutrition.png) | ![Plan](https://github.com/username/project-name/tree/main/screenshots/plan.png) | ![Mood](https://github.com/username/project-name/tree/main/screenshots/mood.png) |
+| ![Nutrition](https://raw.githubusercontent.com/Maibk/evencirtest/6a3f1b8a14dbede3e745c067d7c109aa4dd529b0/Nutrition%20Screen.jpg) | ![Plan](https://raw.githubusercontent.com/Maibk/evencirtest/6a3f1b8a14dbede3e745c067d7c109aa4dd529b0/Plan%20Sceen.jpg) | ![Mood](https://raw.githubusercontent.com/Maibk/evencirtest/6a3f1b8a14dbede3e745c067d7c109aa4dd529b0/Mood%20Screen.jpg) |
 
-[View All Screenshots](https://github.com/username/project-name/tree/main/screenshots)
 
 ## 4. App Video
 
 A demonstration of the app's flow, including the custom calendar, drag-and-drop workout planning, and interactive mood slider.
 
-[Watch App Demo Video](https://drive.google.com/file/d/xxxx/view)
+[Watch App Demo Video](https://drive.google.com/file/d/1F1ON7WevG1hl98ghM9DLoR1O_OoEUQI1/view?usp=sharing)
 
 ## 5. App APK
 
 Download the latest APK to test the application on an Android device.
 
-[Download APK](https://github.com/username/project-name/releases/download/v1.0/app-release.apk)
+[Download APK](https://drive.google.com/file/d/1tzC2-tiBaUeUOKkCBaZd6kH75yXb9YGR/view?usp=sharing)
+[Download APK](https://drive.google.com/file/d/1tzC2-tiBaUeUOKkCBaZd6kH75yXb9YGR/view?usp=sharing)
+
